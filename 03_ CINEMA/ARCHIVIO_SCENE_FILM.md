@@ -5870,6 +5870,8 @@ Gli studenti disegnano una pianta semplificata del percorso della macchina da pr
 
 **Stato:** DA COMPLETARE — controllare il punto di inizio e fine del piano-sequenza e il timecode sull'edizione scelta.
 
+<a id="dune-part-two-prima-cavalcata"></a>
+
 ## 95. *Dune: Part Two* (Denis Villeneuve, 2024) — la prima cavalcata: attesa e rivelazione attraverso il dettaglio
 
 [↑ Torna all'indice](#indice-interattivo)
