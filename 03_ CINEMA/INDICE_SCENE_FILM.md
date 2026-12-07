@@ -82,7 +82,7 @@ Le voci raggruppano le schede in base ai tag effettivamente presenti.
 - [*Shining* (Stanley Kubrick, 1980)](ARCHIVIO_SCENE_FILM.md#24-shining-stanley-kubrick-1980)
 - [*2001: Odissea nello spazio* (Stanley Kubrick, 1968)](ARCHIVIO_SCENE_FILM.md#25-2001-odissea-nello-spazio-2001-a-space-odyssey-stanley-kubrick-1968)
 - [*Dunkirk* (Christopher Nolan, 2017) / *Tenet* (Christopher Nolan, 2020)](ARCHIVIO_SCENE_FILM.md#27-dunkirk-christopher-nolan-2017-tenet-christopher-nolan-2020)
-- [*Dune: Part Two* (Denis Villeneuve, 2024)](ARCHIVIO_SCENE_FILM.md#95-dune-part-two-denis-villeneuve-2024-la-prima-cavalcata-attesa-e-rivelazione-attraverso-il-dettaglio) — dettaglio, particolare e selezione dell'informazione visiva.
+- [*Dune: Part Two* (Denis Villeneuve, 2024)](ARCHIVIO_SCENE_FILM.md#dune-part-two-prima-cavalcata) — dettaglio, particolare e selezione dell'informazione visiva.
 - [*Revenant - Redivivo* (Alejandro G. Iñárritu, 2015)](ARCHIVIO_SCENE_FILM.md#29-revenant---redivivo-the-revenant-alejandro-g-iñárritu-2015)
 - [*La nascita di una nazione* (*The Birth of a Nation*, D. W. Griffith, 1915)](ARCHIVIO_SCENE_FILM.md#30-la-nascita-di-una-nazione-the-birth-of-a-nation-d-w-griffith-1915)
 - [*WALL-E* (Andrew Stanton, 2008)](ARCHIVIO_SCENE_FILM.md#32-wall-e-andrew-stanton-2008)
@@ -290,7 +290,7 @@ Elenco alfabetico delle schede operative e dei nuclei di confronto. Il collegame
 - [*Close Encounters of the Third Kind / Incontri ravvicinati del terzo tipo* (Steven Spielberg, 1977)](ARCHIVIO_SCENE_FILM.md#89-close-encounters-of-the-third-kind-incontri-ravvicinati-del-terzo-tipo-steven-spielberg-1977-suono-come-linguaggio) — suono come linguaggio.
 - [*Come le foglie al vento* (*Written on the Wind*, Douglas Sirk, 1956)](ARCHIVIO_SCENE_FILM.md#5-come-le-foglie-al-vento-written-on-the-wind-douglas-sirk-1956) — stile melodrammatico e composizione.
 - [*Dunkirk* (Christopher Nolan, 2017) / *Tenet* (Christopher Nolan, 2020)](ARCHIVIO_SCENE_FILM.md#27-dunkirk-christopher-nolan-2017-tenet-christopher-nolan-2020) — IMAX, movimento immersivo e ripresa inversa.
-- [*Dune: Part Two* (Denis Villeneuve, 2024)](ARCHIVIO_SCENE_FILM.md#95-dune-part-two-denis-villeneuve-2024-la-prima-cavalcata-attesa-e-rivelazione-attraverso-il-dettaglio) — dettaglio e particolare nella prima cavalcata del verme.
+- [*Dune: Part Two* (Denis Villeneuve, 2024)](ARCHIVIO_SCENE_FILM.md#dune-part-two-prima-cavalcata) — dettaglio e particolare nella prima cavalcata del verme.
 - [*E.T. l'extra-terrestre* (Steven Spielberg, 1982)](ARCHIVIO_SCENE_FILM.md#11-et-lextra-terrestre-et-the-extra-terrestrial-steven-spielberg-1982) — montaggio alternato e intertestualità.
 - [*E.T. l'extra-terrestre* (Steven Spielberg, 1982) — silhouette e controluce](ARCHIVIO_SCENE_FILM.md#88-et-lextra-terrestre-steven-spielberg-1982-silhouette-controluce-ed-effetti-ottici) — fotografia e composizione.
 - [*El ser querido* (Rodrigo Sorogoyen, 2026) — La sequenza della cena sul set](ARCHIVIO_SCENE_FILM.md#36-el-ser-querido-rodrigo-sorogoyen-2026-la-sequenza-della-cena-sul-set) — direzione degli attori e costruzione della performance attraverso la ripetizione.
