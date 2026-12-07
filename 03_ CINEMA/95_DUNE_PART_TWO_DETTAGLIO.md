@@ -1,4 +1,4 @@
-# 95. *Dune: Part Two* (Denis Villeneuve, 2024) — la prima cavalcata: dettaglio e particolare
+# 95. *Dune: Part Two* (Denis Villeneuve, 2024) — la prima cavalcata: attesa e rivelazione attraverso il dettaglio
 
 [← Torna all'indice SCENE FILM](INDICE_SCENE_FILM.md) · [Apri l'archivio generale](ARCHIVIO_SCENE_FILM.md)
 
@@ -6,83 +6,83 @@
 - **Film:** *Dune: Part Two* (*Dune - Parte Due*).
 - **Regia:** Denis Villeneuve.
 - **Anno:** 2024.
-- **Scena:** la prima cavalcata di Paul Atreides sul verme delle sabbie: dalla preparazione sulla duna e dall'attesa dell'arrivo del verme fino alla presa dei ganci, alla salita e al controllo della creatura.
-- **Durata indicativa:** sequenza di circa tre minuti secondo la documentazione produttiva; delimitazione e durata da controllare sulla copia utilizzata.
-- **Timecode:** non inserito; da verificare sull'edizione effettivamente disponibile.
-
-## Indicizzazione
-- **Concetto principale:** uso del dettaglio e del particolare per selezionare informazioni visive e rendere leggibile un'azione.
-- **Concetti secondari:** scala dei piani, inserto, montaggio analitico, punto di vista, rapporto figura/ambiente, effetti visivi e integrazione fra effetti pratici e digitali.
-- **Tag:** #inquadratura #dettaglio #particolare #inserto #scala-dei-piani #montaggio #punto-di-vista #effetti-visivi #narrazione
+- **Scena:** la prima cavalcata di Paul Atreides sul verme delle sabbie, dalla preparazione e dall'attesa sulla duna fino alla cavalcata mostrata in tutta la sua imponenza.
+- **Concetto principale:** il dettaglio come strumento di costruzione dell'attesa e di ritardo della rivelazione visiva.
+- **Concetti secondari:** scala dei piani, frammentazione dell'azione, montaggio, fuori campo, suspense, rapporto fra visibile e invisibile.
+- **Tag:** #dettaglio #particolare #scala-dei-piani #montaggio #suspense #attesa #rivelazione #fuoricampo #inquadratura
 - **Livello didattico:** Intermedio.
-- **Uso consigliato:** introduzione/analisi formale del dettaglio; esercitazione sulla funzione informativa delle inquadrature ravvicinate.
-
-## Tecniche e aspetti formali
-- **Messa in scena:** Paul deve dimostrare di saper affrontare una prova che i Fremen considerano decisiva. Il corpo dell'attore/stunt performer, gli strumenti per agganciare il verme e la superficie della creatura diventano elementi essenziali dell'azione.
-- **Inquadratura e composizione:** la sequenza alterna la scala ampia del deserto e del verme alla leggibilità ravvicinata di gesti, strumenti e superfici. In visione, isolare i passaggi in cui l'attenzione viene concentrata su un elemento specifico.
-- **Movimento di macchina:** la macchina da presa accompagna la corsa, la caduta e la cavalcata; la resa del movimento deve comunicare instabilità, velocità e difficoltà fisica.
-- **Montaggio:** l'alternanza fra visione d'insieme e inquadrature ravvicinate permette di passare dalla comprensione della geografia dell'azione alla lettura dei suoi passaggi tecnici. Verificare sulla copia i singoli raccordi e la classificazione dei piani.
-- **Suono:** vento, sabbia, movimento del verme, respirazione e musica contribuiscono alla percezione dello sforzo e della scala dell'evento.
-- **Fotografia e luce:** la sequenza è costruita in luce naturale; il rapporto fra sole, ombra, polvere e superficie del verme aiuta a mantenere una sensazione di materialità.
-- **Spazio:** il deserto è inizialmente uno spazio aperto e apparentemente vuoto; l'arrivo del verme trasforma la duna in un ambiente dinamico e pericoloso.
+- **Uso consigliato:** analisi della funzione narrativa delle inquadrature ravvicinate e della progressiva apertura del campo.
 
 ## Analisi della scena
-La prima cavalcata di Paul è costruita come un'azione complessa che lo spettatore deve poter seguire per passaggi. La scala ampia permette di comprendere il rapporto fra il corpo umano, la duna e le dimensioni del verme; le inquadrature ravvicinate concentrano invece l'attenzione sugli elementi che rendono possibile l'azione: i ganci da cavalcatore (maker hooks), la superficie del verme, le zone sensibili che Paul deve esporre e proteggere dalla sabbia, i gesti necessari per mantenersi in equilibrio.
+Villeneuve non mostra immediatamente la cavalcata nella sua interezza. Prima di consegnare allo spettatore la visione spettacolare del verme e di Paul che lo cavalca, costruisce un'attesa attraverso una rappresentazione frammentata dell'evento. Lo spettatore vede elementi, gesti, reazioni e segnali dell'arrivo della creatura, ma non dispone subito di un'immagine complessiva che ricomponga tutto.
 
-Il dettaglio non è quindi un semplice ingrandimento decorativo. Seleziona un'informazione che, nel quadro complessivo, rischierebbe di non essere leggibile. Il montaggio mette in relazione la visione d'insieme e gli elementi ravvicinati: lo spettatore comprende prima la scala della prova e poi può leggere i passaggi materiali che la rendono possibile. La variazione della scala dei piani regola così la quantità e il tipo di informazione offerta.
+La sequenza lavora quindi su una distribuzione progressiva dell'informazione visiva. Le inquadrature ravvicinate concentrano l'attenzione su particolari dell'azione e sul corpo di Paul; il paesaggio e la presenza del verme sono percepiti prima attraverso indizi, attese e porzioni limitate dell'evento. Il montaggio trattiene temporaneamente la visione d'insieme: sappiamo che qualcosa di enorme sta per accadere, ma dobbiamo aspettare per poterlo vedere pienamente.
 
-Per l'analisi in classe è importante distinguere:
-- **Dettaglio:** inquadratura ravvicinata di un oggetto o di una sua parte, per esempio il gancio o un elemento della superficie del verme.
-- **Particolare:** inquadratura ravvicinata di una parte del corpo umano, per esempio mani o piedi, se presenti nel frammento selezionato.
-- **Inserto:** inquadratura breve che isola un elemento dell'azione e lo collega al contesto attraverso il montaggio. Non è sinonimo automatico di dettaglio: descrive soprattutto una funzione nella costruzione della sequenza.
+Quando la scala dell'inquadratura si apre e il verme appare nella sua dimensione, la rivelazione ha un effetto maggiore proprio perché è stata preparata dalla parzialità delle immagini precedenti. Il campo largo non comunica soltanto dove si trova Paul: restituisce improvvisamente la misura della creatura, la sproporzione fra uomo e ambiente e la portata dell'impresa. La soddisfazione visiva nasce anche dal confronto con ciò che fino a quel momento era rimasto nascosto o mostrato solo in parte.
 
-La documentazione produttiva conferma quanto la leggibilità dei dettagli della superficie fosse importante: per le inquadrature ravvicinate il modello digitale del verme fu ricostruito con un livello di definizione molto elevato, riprendendo e sviluppando le texture degli effetti pratici. La sequenza combina riprese sul set, elementi pratici, basi mobili, sabbia e interventi digitali. Queste informazioni aiutano a distinguere l'effetto visibile sullo schermo dal processo produttivo che lo ha realizzato.
+Il punto centrale da far osservare agli studenti è dunque il rapporto fra **inquadratura ravvicinata e campo largo**: prima la regia seleziona e trattiene, poi allarga e rivela. Il dettaglio assume una funzione narrativa perché controlla il momento in cui lo spettatore può comprendere visivamente la totalità dell'evento.
+
+Questa scelta è esplicitamente confermata da Villeneuve: il regista ha spiegato che la tensione della preparazione deriva anche dalla staticità di Paul davanti al paesaggio e dall'idea che ciò che non si vede possa risultare più minaccioso. Ha indicato *Lo squalo* di Steven Spielberg come riferimento per la costruzione della paura attraverso la presenza non ancora mostrata. La scena non si basa quindi soltanto sulla spettacolarità del verme, ma sulla gestione dell'attesa prima della sua piena apparizione.
+
+## Aspetti formali da osservare
+- **Scala dei piani:** passaggio dalle inquadrature ravvicinate e parziali al campo largo che restituisce la dimensione complessiva della cavalcata.
+- **Dettaglio e particolare:** gli elementi isolati orientano l'attenzione e fanno percepire l'azione per frammenti. Durante la visione, distinguere con precisione i dettagli di oggetti o superfici dai particolari del corpo umano.
+- **Montaggio:** la successione delle inquadrature regola la quantità di informazioni date allo spettatore e ritarda la visione completa.
+- **Fuori campo:** la presenza del verme viene anticipata prima che la creatura sia pienamente visibile; il suono e gli indizi visivi contribuiscono ad alimentare l'attesa.
+- **Composizione e spazio:** il paesaggio aperto e apparentemente immobile rende ancora più significativa l'irruzione di una presenza gigantesca.
+- **Suono:** vibrazioni, rumori della sabbia e suono del verme contribuiscono a far percepire qualcosa che si avvicina o si manifesta oltre ciò che l'immagine mostra.
+- **Movimento di macchina:** la diversa mobilità della macchina da presa accompagna gli stati emotivi dei personaggi; Greig Fraser ha descritto il preludio come più nervoso e legato alla prospettiva di Chani, mentre le inquadrature di Paul risultano più ferme e concentrate.
 
 ## Perché è didatticamente utile
-La scena consente di spiegare che il dettaglio guida lo sguardo e organizza l'informazione: non vediamo tutto con la stessa distanza, ma la regia decide quali elementi rendere momentaneamente prioritari. È inoltre un esempio contemporaneo, immediatamente leggibile, per mostrare come una sequenza spettacolare possa essere scomposta in gesti e informazioni visive precise.
+La scena mostra con grande chiarezza che il significato di un'inquadratura dipende anche da quando viene mostrata e da ciò che la precede. Un dettaglio può avere una funzione narrativa non perché aggiunge semplicemente un'informazione, ma perché ne trattiene altre: mostra una parte, nasconde il tutto e prepara una rivelazione successiva.
+
+È un esempio efficace per comprendere come la suspense possa essere costruita anche senza un montaggio frenetico. L'attesa nasce dalla limitazione temporanea del campo visivo, dalla durata delle inquadrature, dal fuori campo e dalla progressiva apertura della scala dei piani.
 
 ## Obiettivo didattico
-Riconoscere le inquadrature ravvicinate e distinguere dettaglio, particolare e inserto; spiegare con almeno due evidenze come la variazione della scala dei piani orienti l'attenzione e renda comprensibile l'azione.
+Comprendere come la successione di inquadrature ravvicinate e campi larghi possa regolare la quantità di informazioni visive offerte allo spettatore, costruire l'attesa e aumentare l'impatto della rivelazione.
 
 ## Come utilizzarla in classe
-1. **Prima visione:** mostrare il frammento senza anticipare la spiegazione. Chiedere agli studenti di individuare il momento in cui capiscono concretamente come Paul riesca a salire sul verme.
-2. **Seconda visione:** assegnare il compito di annotare le inquadrature che isolano uno strumento, una parte del verme o un gesto del corpo.
-3. **Terza visione:** fermare alcuni passaggi e classificare le inquadrature, distinguendo ciò che si vede da ciò che si deduce.
-4. **Rielaborazione:** costruire una breve tabella o uno storyboard a due colonne: «inquadratura ravvicinata» / «informazione che comunica». Confrontare poi il risultato con la sequenza senza quei passaggi, discutendo quali informazioni andrebbero perdute.
+1. **Prima visione:** mostrare la sequenza senza anticipare il meccanismo della rivelazione. Chiedere agli studenti in quale momento hanno potuto comprendere davvero la dimensione del verme.
+2. **Seconda visione:** invitare gli studenti a individuare quali elementi vengono mostrati prima della visione complessiva della cavalcata e quali informazioni restano temporaneamente nascoste.
+3. **Terza visione:** fermare la sequenza nei punti di passaggio fra inquadrature ravvicinate e campo largo. Chiedere che cosa sappiamo in quel momento e che cosa ancora non possiamo vedere.
+4. **Rielaborazione:** ricostruire la progressione della sequenza con una serie di fotogrammi, distinguendo «immagine parziale / informazione trattenuta / rivelazione».
 
 ## Domande da porre agli studenti
-1. Quali informazioni riusciamo a cogliere grazie alle inquadrature ravvicinate?
-2. Che differenza c'è tra vedere Paul e il verme nel loro insieme e osservare da vicino uno strumento o un gesto?
-3. Quali inquadrature possono essere definite dettagli, quali particolari e quali inserti? Su quali elementi visivi basiamo la classificazione?
-4. Il dettaglio interrompe l'azione oppure ci permette di seguirla meglio?
-5. In che modo il montaggio alterna la percezione della grandezza del verme e la comprensione dei gesti necessari per cavalcarlo?
+1. Perché Villeneuve non mostra subito il verme e la cavalcata nella loro interezza?
+2. Che cosa sappiamo dell'evento attraverso i dettagli prima di poterlo vedere completamente?
+3. Quali informazioni vengono trattenute e quali vengono anticipate?
+4. Che effetto produce il passaggio al campo largo dopo una successione di immagini parziali?
+5. Se la scena iniziasse direttamente con un campo largo del verme, l'apparizione avrebbe lo stesso impatto? Perché?
+6. In che modo suono e fuori campo contribuiscono all'attesa?
 
 ## Concetti che permette di spiegare
-- Scala dei piani e selezione dell'informazione.
-- Dettaglio, particolare e inserto.
-- Rapporto tra inquadratura ravvicinata, montaggio e leggibilità dell'azione.
-- Attenzione dello spettatore e gerarchia visiva.
-- Integrazione fra effetti pratici e digitali nella costruzione di una superficie credibile.
+- Dettaglio e particolare come selezione dell'informazione.
+- Campo largo e funzione della visione d'insieme.
+- Variazione della scala dei piani.
+- Montaggio come gestione progressiva dell'informazione.
+- Fuori campo e presenza non ancora mostrata.
+- Attesa, suspense e ritardo della rivelazione.
+- Rapporto fra durata dell'inquadratura e aspettativa dello spettatore.
 
 ## Collegamenti
-- **Teoria e bibliografia:** David Bordwell e Kristin Thompson, *Film Art: An Introduction*, per la relazione fra inquadratura, montaggio e organizzazione dell'informazione; Gilles Deleuze, *L'immagine-movimento*, per l'approfondimento del primo piano e della sua funzione espressiva.
-- **Altre scene dell'archivio:** *Persona* — primo piano come forma espressiva; *Blow-Up* — ingrandimento, dettaglio e interpretazione; *Million Dollar Baby* — variazione della scala dei piani; *C'era una volta il West* — dettaglio, attesa e costruzione della tensione.
-- **Autori/registi:** Denis Villeneuve; Greig Fraser (direttore della fotografia).
-- **Generi o forme:** fantascienza; cinema spettacolare contemporaneo; effetti visivi.
+- **Con *Lo squalo* (Steven Spielberg, 1975):** la minaccia viene resa percepibile prima di essere mostrata pienamente; il fuori campo e gli indizi sostengono l'attesa.
+- **Con *C'era una volta il West* (Sergio Leone, 1968):** il dettaglio e la durata dilatano l'attesa prima della risoluzione dell'azione.
+- **Con *Blow-Up* (Michelangelo Antonioni, 1966):** il dettaglio e l'ingrandimento modificano ciò che lo spettatore può sapere e interpretare.
+- **Teoria:** David Bordwell e Kristin Thompson, *Film Art: An Introduction*, per la gestione dell'informazione narrativa e il rapporto fra inquadratura e montaggio; Noël Burch, *Theory of Film Practice*, per l'analisi delle relazioni fra campo, fuori campo e organizzazione dello spazio.
 
 ## Note didattiche
-- **Contenuti sensibili / avvertenze:** pericolo fisico e situazione di forte tensione, senza particolare contenuto grafico nella porzione della cavalcata.
-- **Necessità di contestualizzazione:** spiegare brevemente che Paul è un giovane arrivato su Arrakis che sta cercando di essere riconosciuto dai Fremen. Cavalcare un verme è una prova di coraggio e competenza, normalmente affrontata da chi conosce già il deserto. Non è necessario conoscere l'intera trama.
-- **Durata consigliata del frammento:** la sequenza della prima cavalcata; scegliere inizio e fine dopo aver controllato la copia.
-- **Accessibilità:** anticipare il lessico essenziale (duna, verme, ganci, Fremen); fornire una consegna di osservazione breve e consentire una seconda visione.
-- **Verifica formativa:** consegnare una tabella con tre fotogrammi o tre momenti della sequenza. Per ciascuno, lo studente indica la scala dell'inquadratura, classifica l'eventuale dettaglio/particolare/inserto e spiega quale informazione viene resa leggibile. La valutazione considera correttezza terminologica e capacità di collegare la scelta formale alla sua funzione.
+- **Necessità di contestualizzazione:** spiegare brevemente che Paul sta affrontando per la prima volta la prova di cavalcare un verme delle sabbie, gesto che per i Fremen richiede coraggio e conoscenza del deserto. Non è necessario conoscere l'intera trama.
+- **Durata consigliata del frammento:** includere la preparazione e l'attesa, la prima apparizione e la progressiva rivelazione della cavalcata; definire i timecode sulla copia utilizzata.
+- **Accessibilità:** anticipare il lessico essenziale (campo largo, dettaglio, particolare, fuori campo, suspense); consentire una seconda visione e fornire una traccia di osservazione.
+- **Verifica formativa:** gli studenti selezionano tre momenti della sequenza — attesa, informazione parziale, rivelazione — e spiegano per ciascuno che cosa viene mostrato, che cosa resta nascosto e quale effetto produce la scelta sullo spettatore.
+- **Precisazione terminologica:** non classificare automaticamente ogni inquadratura ravvicinata come dettaglio. Distinguere il dettaglio (oggetto o sua parte) dal particolare (parte del corpo) e dall'inserto (inquadratura isolata per la sua funzione nel montaggio).
 
 ## Fonti
-- DNEG, «Return to Arrakis for a closer look at our Oscar-nominated work on *Dune: Part Two*», approfondimento sugli effetti visivi della cavalcata e sulla ricostruzione ad alta definizione della superficie del verme: https://www.dneg.com/news/return-to-arrakis-for-a-closer-look-at-our-work-on-dune-part-two
-- British Cinematographer, Greig Fraser, «Dune: Part Two», sulla progettazione e ripresa della sequenza: https://britishcinematographer.co.uk/greig-fraser-asc-acs-dune-part-two/
-- Vanity Fair, «Denis Villeneuve Breaks Down the Sandworm Scene», analisi del regista sulla costruzione dell'azione e sulla scelta della luce naturale: https://www.vanityfair.com/video/watch/notes-on-a-scene-dune-part-two-director-denis-villenueve-breaks-down-a-scene
-- *The Art and Soul of Dune: Part Two*, a cura di Tanya Lapointe e Stefanie Broos, Insight Editions, 2024.
+- Denis Villeneuve, «Notes on a Scene: Dune: Part Two», *Vanity Fair*. Il regista spiega la tensione generata dalla staticità del paesaggio e dalla creatura non ancora visibile, richiamando *Lo squalo*: https://www.vanityfair.com/video/watch/notes-on-a-scene-dune-part-two-director-denis-villenueve-breaks-down-a-scene
+- Greig Fraser, «Dune: Part Two», *Variety*, breakdown della sequenza: Fraser descrive le diverse prospettive emotive di Chani e Paul e le scelte di macchina da presa: https://www.youtube.com/watch?v=H84maCQEg7k
+- Greig Fraser, intervista a *British Cinematographer*, sulla progettazione e sulla complessità produttiva della cavalcata: https://britishcinematographer.co.uk/greig-fraser-asc-acs-dune-part-two/
+- Tanya Lapointe e Stefanie Broos (a cura di), *The Art and Soul of Dune: Part Two*, Insight Editions, 2024.
 - Bordwell, David e Kristin Thompson, *Film Art: An Introduction*, McGraw-Hill.
-- Deleuze, Gilles, *L'immagine-movimento*, Ubulibri.
+- Burch, Noël, *Theory of Film Practice*, Princeton University Press.
 
-**Stato:** DA VERIFICARE — la funzione didattica e la documentazione produttiva sono definite; controllare sulla copia effettivamente utilizzata i singoli piani, la presenza e la classificazione di ciascun dettaglio/particolare e il timecode.
+**Stato:** ANALISI DIDATTICA AGGIORNATA — verificare sulla copia utilizzata la successione precisa dei piani e annotare i timecode del preludio, delle inquadrature ravvicinate e della prima rivelazione in campo largo.
